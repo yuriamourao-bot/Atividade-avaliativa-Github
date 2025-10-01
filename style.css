@@ -1,0 +1,28 @@
+body{
+    background-image: url(fundo.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1
+{
+ font-family: 'Times New Roman', Times, serif, Arial, sans-serif; color: rgb(187, 185, 185); 
+}
+h4
+{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p
+{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-size: 20px;
+}
+ul
+{
+ font-family: Arial, Helvetica, sans-serif; font-size: 20px;
+}
+ 
+div
+{
+justify-self: center; display: flex;
+}
